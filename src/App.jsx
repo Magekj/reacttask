@@ -45,7 +45,7 @@ return(
 <Route path="/contact" element={<Contact/>}/>
 
 
-</Routes>
+</Routes >
 
 
 </BrowserRouter>
